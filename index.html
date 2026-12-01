@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Интернет-магазин — Избранное</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Каталог товаров</h1>
+        <p>Избранное (<span id="favorites-count">0</span>)</p>
+    </header>
+
+    <main>
+        <label>
+            <input type="checkbox" id="favorites-only">
+            Только избранное
+        </label>
+
+        <p id="favorites-empty" hidden>В избранном пока пусто</p>
+
+        <section class="catalog">
+            <article class="product-card">
+                <h3>Беспроводная мышь</h3>
+                <p>1 290 ₽</p>
+                <button
+                    type="button"
+                    class="favorite-button"
+                    aria-label="В избранном"
+                    aria-pressed="false"
+                >♡</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Механическая клавиатура</h3>
+                <p>4 590 ₽</p>
+                <button
+                    type="button"
+                    class="favorite-button"
+                    aria-label="В избранном"
+                    aria-pressed="false"
+                >♡</button>
+            </article>
+
+            <article class="product-card">
+                <h3>Игровые наушники</h3>
+                <p>3 150 ₽</p>
+                <button
+                    type="button"
+                    class="favorite-button"
+                    aria-label="В избранном"
+                    aria-pressed="false"
+                >♡</button>
+            </article>
+        </section>
+    </main>
+
+</body>
+</html>
